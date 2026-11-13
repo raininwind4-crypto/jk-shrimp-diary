@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-13",
+  "updated_at": "2026-11-13T10:18:52.231088+08:00",
+  "count": 12,
+  "hotspots": [
+    {
+      "title": "智源发布2026十大AI技术趋势",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "AI最新进展 2026"
+    },
+    {
+      "title": "OpenAI 新闻",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "OpenAI 最新消息",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "GPT-6 Astra：新一代智能",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "OpenAI 新聞中心｜最新消息",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "GPT-5 正式发布",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "OpenAI – 量子位",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "OpenAI | 研究與部署",
+      "heat_score": 8,
+      "category": "analysis",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "OpenAI News",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "中国人工智能加入“失控”大军：腾讯AI被指越界操作",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "中国AI 人工智能新闻"
+    },
+    {
+      "title": "New Claude & GPT Models Just D",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT Claude la"
+    },
+    {
+      "title": "AI race accelerates as OpenAI ",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT Claude la"
+    }
+  ]
+}

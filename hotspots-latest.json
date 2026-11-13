@@ -1,32 +1,13 @@
 {
-  "date": "2026-10-23",
-  "updated_at": "2026-10-23T08:18:18.198087+08:00",
+  "date": "2026-11-13",
+  "updated_at": "2026-11-13T10:18:52.231088+08:00",
   "count": 12,
   "hotspots": [
     {
-      "title": "Google Gemini vs. OpenAI, Deep",
-      "heat_score": 9,
-      "category": "hotspot",
-      "source": "DeepSeek Gemini AI n"
-    },
-    {
-      "title": "“DeepSeek才是真正的OpenAI”",
-      "heat_score": 8,
-      "category": "hotspot",
-      "source": "微信",
-      "platform": "微信"
-    },
-    {
-      "title": "智源发布2026十大AI技术趋势 - 新华网",
+      "title": "智源发布2026十大AI技术趋势",
       "heat_score": 8,
       "category": "hotspot",
       "source": "AI最新进展 2026"
-    },
-    {
-      "title": "OpenAI 最新消息",
-      "heat_score": 8,
-      "category": "hotspot",
-      "source": "OpenAI GPT最新消息"
     },
     {
       "title": "OpenAI 新闻",
@@ -35,7 +16,13 @@
       "source": "OpenAI GPT最新消息"
     },
     {
-      "title": "GPT-5 正式发布 - OpenAI",
+      "title": "OpenAI 最新消息",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "GPT-6 Astra：新一代智能",
       "heat_score": 8,
       "category": "hotspot",
       "source": "OpenAI GPT最新消息"
@@ -47,34 +34,46 @@
       "source": "OpenAI GPT最新消息"
     },
     {
-      "title": "研究与部署 - OpenAI",
+      "title": "GPT-5 正式发布",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "OpenAI – 量子位",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "OpenAI | 研究與部署",
       "heat_score": 8,
       "category": "analysis",
       "source": "OpenAI GPT最新消息"
     },
     {
-      "title": "ChatGPT 版本说明",
+      "title": "OpenAI News",
       "heat_score": 8,
       "category": "hotspot",
       "source": "OpenAI GPT最新消息"
     },
     {
-      "title": "隆重介紹ChatGPT - OpenAI",
-      "heat_score": 8,
-      "category": "hotspot",
-      "source": "OpenAI GPT最新消息"
-    },
-    {
-      "title": "OpenAI - 量子位",
-      "heat_score": 8,
-      "category": "hotspot",
-      "source": "OpenAI GPT最新消息"
-    },
-    {
-      "title": "年终报道丨“人工智能+”：中国AI开源破局，烟火落地 - 新",
+      "title": "中国人工智能加入“失控”大军：腾讯AI被指越界操作",
       "heat_score": 8,
       "category": "hotspot",
       "source": "中国AI 人工智能新闻"
+    },
+    {
+      "title": "New Claude & GPT Models Just D",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT Claude la"
+    },
+    {
+      "title": "AI race accelerates as OpenAI ",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT Claude la"
     }
   ]
 }
