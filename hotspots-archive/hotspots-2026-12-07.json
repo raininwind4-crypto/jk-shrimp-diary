@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07T10:57:48.600961+08:00",
+  "count": 12,
+  "hotspots": [
+    {
+      "title": "OpenAI undercuts Claude by 95%",
+      "heat_score": 9,
+      "category": "hotspot",
+      "source": "OpenAI GPT Claude la"
+    },
+    {
+      "title": "Chinese AI developers target G",
+      "heat_score": 9,
+      "category": "hotspot",
+      "source": "DeepSeek Gemini AI n"
+    },
+    {
+      "title": "智源发布2026十大AI技术趋势",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "AI最新进展 2026"
+    },
+    {
+      "title": "AI agent trends 2026 report",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "AI最新进展 2026"
+    },
+    {
+      "title": "OpenAI Live as GPT‑5 AI Model ",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "OpenAI推出新模型GPT-6 Astra 強調資安防護|",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "OpenAI 反擊傳提前推新模型CEO 奧特曼聲稱在內部評估",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "Six major ChatGPT updates Open",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "安全疑慮再起OpenAI新模型GPT-6.1 Astra喊卡",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "OpenAI因安全隱患取消發布最新AI模型| 專題透視",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "【美股新聞】OpenAI GPT 商店或將於下週首次亮相，開",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "https://news.google.com/read/C",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "中国AI 人工智能新闻"
+    }
+  ]
+}
