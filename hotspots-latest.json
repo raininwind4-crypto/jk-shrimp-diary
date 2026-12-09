@@ -1,43 +1,19 @@
 {
-  "date": "2026-12-07",
-  "updated_at": "2026-12-07T10:57:48.600961+08:00",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T14:18:12.180009+08:00",
   "count": 12,
   "hotspots": [
     {
-      "title": "OpenAI undercuts Claude by 95%",
-      "heat_score": 9,
-      "category": "hotspot",
-      "source": "OpenAI GPT Claude la"
-    },
-    {
-      "title": "Chinese AI developers target G",
+      "title": "DeepSeek V4 is here: How it co",
       "heat_score": 9,
       "category": "hotspot",
       "source": "DeepSeek Gemini AI n"
     },
     {
-      "title": "智源发布2026十大AI技术趋势",
+      "title": "2026 年Google I/O 大会上发布的Android",
       "heat_score": 8,
       "category": "hotspot",
       "source": "AI最新进展 2026"
-    },
-    {
-      "title": "AI agent trends 2026 report",
-      "heat_score": 8,
-      "category": "hotspot",
-      "source": "AI最新进展 2026"
-    },
-    {
-      "title": "OpenAI Live as GPT‑5 AI Model ",
-      "heat_score": 8,
-      "category": "hotspot",
-      "source": "OpenAI GPT最新消息"
-    },
-    {
-      "title": "OpenAI推出新模型GPT-6 Astra 強調資安防護|",
-      "heat_score": 8,
-      "category": "hotspot",
-      "source": "OpenAI GPT最新消息"
     },
     {
       "title": "OpenAI 反擊傳提前推新模型CEO 奧特曼聲稱在內部評估",
@@ -46,7 +22,13 @@
       "source": "OpenAI GPT最新消息"
     },
     {
-      "title": "Six major ChatGPT updates Open",
+      "title": "GPT-4.1正式上线ChatGPT 网友实测却大呼失望- ",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "OpenAI to launch new model aft",
       "heat_score": 8,
       "category": "hotspot",
       "source": "OpenAI GPT最新消息"
@@ -64,16 +46,34 @@
       "source": "OpenAI GPT最新消息"
     },
     {
-      "title": "【美股新聞】OpenAI GPT 商店或將於下週首次亮相，開",
+      "title": "OpenAI Secretly Released a NEW",
       "heat_score": 8,
       "category": "hotspot",
       "source": "OpenAI GPT最新消息"
     },
     {
-      "title": "https://news.google.com/read/C",
+      "title": "https://news.google.com/rss/ar",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT最新消息"
+    },
+    {
+      "title": "量子位– 追踪人工智能新趋势，报道科技行业新突破",
       "heat_score": 8,
       "category": "hotspot",
       "source": "中国AI 人工智能新闻"
+    },
+    {
+      "title": "字节启动最大规模架构调整CEO梁汝波亲掌AI大模型业务",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "中国AI 人工智能新闻"
+    },
+    {
+      "title": "Anthropic restricts new AI mod",
+      "heat_score": 8,
+      "category": "hotspot",
+      "source": "OpenAI GPT Claude la"
     }
   ]
 }
